@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f4f6ff">
+    <meta name="description" content="PRISM X by Airs — Create, Build, Play.">
+
+    <title>PRISM X — by Airs</title>
+
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">P</div>
+
+                <div class="brand-text">
+                    <h2>PRISM X</h2>
+                    <span>by Airs</span>
+                </div>
+            </div>
+
+            <div class="nav-label">WORKSPACE</div>
+
+            <nav class="navigation">
+
+                <button class="nav-item active" data-page="home">
+                    <span>◈</span>
+                    Overview
+                </button>
+
+                <button class="nav-item" data-page="projects">
+                    <span>▦</span>
+                    Projects
+                </button>
+
+                <button class="nav-item" data-page="editor">
+                    <span>◇</span>
+                    Editor
+                </button>
+
+                <button class="nav-item" data-page="assets">
+                    <span>▧</span>
+                    Assets
+                </button>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="status-dot"></div>
+                <span>AIR SYSTEM READY</span>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <button class="mobile-menu" id="mobileMenu"
+                        aria-label="Toggle navigation">
+                    ☰
+                </button>
+
+                <div class="breadcrumb">
+                    Workspace <span>/</span> Overview
+                </div>
+
+                <div class="top-actions">
+
+                    <button class="icon-button"
+                            id="settingsButton"
+                            title="Settings">
+                        ⚙
+                    </button>
+
+                    <div class="profile">A</div>
+
+                </div>
+
+            </header>
+
+            <!-- PAGE CONTENT -->
+            <section class="content" id="mainContent">
+
+                <!-- HERO -->
+                <section class="welcome">
+
+                    <div class="welcome-text">
+
+                        <span class="eyebrow">
+                            AIR CREATIVE ENVIRONMENT
+                        </span>
+
+                        <h1>
+                            Create something<br>
+                            <span>extraordinary.</span>
+                        </h1>
+
+                        <p>
+                            Your creative environment for building,
+                            designing and creating with AIR.
+                        </p>
+
+                        <button class="primary-button"
+                                id="heroCreate">
+                            <span>＋</span>
+                            Create Project
+                        </button>
+
+                    </div>
+
+                    <div class="hero-symbol">
+                        <div class="prism-orbit"></div>
+                        <div class="prism">✧</div>
+                        <div class="prism-glow"></div>
+                    </div>
+
+                </section>
+
+                <!-- QUICK ACTIONS -->
+                <section class="section">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Start creating</h2>
+                            <p>Choose your next destination.</p>
+                        </div>
+                    </div>
+
+                    <div class="action-grid">
+
+                        <button class="action-card create-card"
+                                id="newProject">
+
+                            <div class="card-icon">＋</div>
+
+                            <h3>New Project</h3>
+
+                            <p>
+                                Start with a fresh AIR project.
+                            </p>
+
+                            <span class="card-arrow">↗</span>
+
+                        </button>
+
+                        <button class="action-card"
+                                id="openProject">
+
+                            <div class="card-icon">▱</div>
+
+                            <h3>Open Project</h3>
+
+                            <p>
+                                Continue working on your projects.
+                            </p>
+
+                            <span class="card-arrow">↗</span>
+
+                        </button>
+
+                        <button class="action-card"
+                                id="openEditor">
+
+                            <div class="card-icon">⌘</div>
+
+                            <h3>Open Editor</h3>
+
+                            <p>
+                                Enter the PRISM X workspace.
+                            </p>
+
+                            <span class="card-arrow">↗</span>
+
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <!-- RECENT PROJECTS -->
+                <section class="section recent-section">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <h2>Recent projects</h2>
+                            <p>Your latest workspace activity.</p>
+                        </div>
+
+                        <button class="text-button"
+                                id="viewProjects">
+                            View all →
+                        </button>
+
+                    </div>
+
+                    <div class="empty-projects">
+
+                        <div class="empty-icon">◇</div>
+
+                        <h3>No projects yet</h3>
+
+                        <p>
+                            Your projects will appear here.
+                            Create your first project to begin.
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <!-- FOOTER -->
+                <footer>
+
+                    <span>PRISM X</span>
+                    <span>•</span>
+                    AIR CREATIVE STUDIO
+
+                    <span class="version">
+                        VERSION 0.1.0
+                    </span>
+
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
