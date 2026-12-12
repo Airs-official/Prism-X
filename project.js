@@ -45,31 +45,8 @@ const PrismProjects = (() => {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(projects));
     }
 
-    function createProject(name, template) {
-        const cleanName = name.trim();
-
-        if (!cleanName) {
-            throw new Error("Please enter a project name.");
-        }
-
-        if (!templates.some(item => item.id === template)) {
-            throw new Error("Please select a valid template.");
-        }
-
-        const projects = getProjects();
-
-        const project = {
-            id: crypto.randomUUID(),
-            name: cleanName,
-            template,
-            createdAt: new Date().toISOString(),
-            version: "0.1.0"
-        };
-
-        projects.push(project);
-        saveProjects(projects);
-
-        return project;
+    function createProject() {
+       openProjectModal();
     }
 
     function deleteProject(id) {
